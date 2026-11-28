@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Engebretsen Digital — Independent Norwegian software studio behind the Malmverk offline creative tools.">
+  <title>Engebretsen Digital — Malmverk Software</title>
+  <style>
+    :root {
+      --bg-light: #f4f2ec;
+      --bg-dark: #111317;
+      --surface-light: #ffffff;
+      --surface-dark: #1a1e25;
+      --border-light: #d6d2c8;
+      --border-dark: #2c323d;
+      --text-light: #181a1f;
+      --text-dark: #f0eee8;
+      --muted-light: #555963;
+      --muted-dark: #a2a8b5;
+      --accent-light: #c84b18;
+      --accent-dark: #ff6b2c;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --border: var(--border-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --accent: var(--accent-light);
+
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --border: var(--border-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --accent: var(--accent-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.1rem 0;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 3.5rem 0 4rem;
+    }
+
+    .hero {
+      margin-bottom: 3rem;
+    }
+
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 0.6rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.12;
+      margin: 0 0 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 62ch;
+      margin: 0 0 1.75rem;
+    }
+
+    .cta {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.7rem 1.25rem;
+      border-radius: 6px;
+    }
+
+    .cta:hover,
+    .cta:focus-visible {
+      opacity: 0.9;
+    }
+
+    section {
+      margin-top: 3rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      margin: 0 0 1rem;
+      letter-spacing: -0.01em;
+    }
+
+    .grid {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.08rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .card a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+
+    .card a:hover,
+    .card a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .panel {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+    }
+
+    .panel p {
+      margin: 0.4rem 0;
+      color: var(--muted);
+    }
+
+    .panel a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .panel a:hover,
+    .panel a:focus-visible {
+      text-decoration: underline;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    footer a {
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#top">Engebretsen Digital <span>// Malmverk</span></a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#products">Software</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">Independent Norwegian Software Studio</p>
+      <h1 id="hero-title">Engebretsen Digital</h1>
+      <p class="lead">
+        Creators of the Malmverk offline creative studio suite — fast, local-first software tools for
+        font design, pixel art, and retro audio synthesis across desktop and mobile platforms.
+      </p>
+      <a class="cta" href="https://e-digital.itch.io">Explore Malmverk Storefront</a>
+    </section>
+
+    <section id="products" aria-labelledby="products-title">
+      <h2 id="products-title">Malmverk Software</h2>
+      <ul class="grid">
+        <li class="card">
+          <div>
+            <h3>Malmverk Fonts (MV-04)</h3>
+            <p>
+              100% offline font creation studio for vector, calligraphy, cursive, and pixel typefaces.
+              Export installable .TTF, .OTF, mobile profiles, and bitmap sprite sheets.
+            </p>
+          </div>
+          <a href="https://e-digital.itch.io/malmverk-fonts">View Malmverk Fonts</a>
+        </li>
+        <li class="card">
+          <div>
+            <h3>Malmverk Sprite</h3>
+            <p>
+              Dedicated offline pixel-art and sprite-sheet workshop crafted for game developers,
+              illustrators, and indie creators.
+            </p>
+          </div>
+          <a href="https://e-digital.itch.io">View on Storefront</a>
+        </li>
+        <li class="card">
+          <div>
+            <h3>Malmverk SFX</h3>
+            <p>
+              Procedural retro sound-effect synthesizer designed for rapid, royalty-free game audio
+              creation with zero accounts or cloud lock-in.
+            </p>
+          </div>
+          <a href="https://e-digital.itch.io">View on Storefront</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Offline-First &amp; Privacy</h2>
+      <div class="panel">
+        <p>
+          All Malmverk applications are built to run 100% offline on your own device. We do not
+          require accounts, display ads, or collect personal data or telemetry.
+        </p>
+        <p>
+          <a href="https://itch.io/blog/1814372/malmverk-fonts-privacy-policy">Read the Malmverk Fonts Privacy Policy</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Company &amp; Support</h2>
+      <div class="panel">
+        <p><strong>Legal Entity:</strong> Engebretsen Digital (Norway)</p>
+        <p><strong>Organization Number:</strong> 937 796 684</p>
+        <p>
+          <strong>Support &amp; Business Inquiries:</strong>
+          <a href="mailto:malmverk.team@outlook.com">malmverk.team@outlook.com</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Engebretsen Digital. All rights reserved.</span>
+      <a href="https://itch.io/blog/1814372/malmverk-fonts-privacy-policy">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
