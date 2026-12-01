@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Official Terms of Use & End-User License Agreement (EULA) for Malmverk SFX, Malmverk Sprite, and Malmverk Fonts by Engebretsen Digital.">
+  <title>Terms of Use &amp; EULA — Malmverk Software | Engebretsen Digital</title>
+  <style>
+    :root {
+      --bg-light: #f4f2ec;
+      --bg-dark: #111317;
+      --surface-light: #ffffff;
+      --surface-dark: #1a1e25;
+      --border-light: #d6d2c8;
+      --border-dark: #2c323d;
+      --text-light: #181a1f;
+      --text-dark: #f0eee8;
+      --muted-light: #555963;
+      --muted-dark: #a2a8b5;
+      --accent-light: #c84b18;
+      --accent-dark: #ff6b2c;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --border: var(--border-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --accent: var(--accent-light);
+
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --border: var(--border-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --accent: var(--accent-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.1rem 0;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand span { color: var(--accent); }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    main { padding: 3rem 0 4rem; }
+
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 0.5rem;
+    }
+
+    h1 {
+      font-size: clamp(1.85rem, 4.5vw, 2.6rem);
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      letter-spacing: -0.02em;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 2rem;
+    }
+
+    .panel {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin: 0 0 0.65rem;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0.5rem 0;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 0.5rem 0 0.25rem;
+      padding-left: 1.25rem;
+      color: var(--muted);
+    }
+
+    li { margin: 0.45rem 0; }
+
+    strong { color: var(--text); }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover,
+    a:focus-visible { text-decoration: underline; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    footer a { color: var(--muted); font-weight: 500; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">Engebretsen Digital <span>// Malmverk</span></a>
+      <nav aria-label="Primary">
+        <a href="./index.html">&larr; Back to Engebretsen Digital</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="eyebrow">Terms of Use &amp; Software License (EULA)</p>
+    <h1>Malmverk Software Terms of Use</h1>
+    <p class="updated">
+      Applies to <strong>Malmverk SFX</strong> (<code>com.malmverk.sfx</code>),
+      <strong>Malmverk Sprite</strong> (<code>com.malmverk.sprite</code>), and
+      <strong>Malmverk Fonts</strong> (<code>com.malmverk.fonts</code>) across iOS, iPadOS, macOS, Android, ChromeOS, Windows, and Linux.<br>
+      Last updated: December 1, 2026
+    </p>
+
+    <section class="panel" aria-labelledby="license-title">
+      <h2 id="license-title">1. Single-User Software License</h2>
+      <p>
+        All Malmverk applications, source code, user interfaces, visual designs, built-in engines, and bundled assets are copyrighted intellectual property of <strong>Engebretsen Digital</strong> (Norway, Org.nr 937 796 684). All rights reserved.
+      </p>
+      <p>
+        Purchasing or downloading a Malmverk application grants you a personal, non-exclusive, non-transferable license to install and use the software on devices you own or control (subject to the storefront's standard platform license, such as Apple App Store, Google Play Store, or itch.io).
+      </p>
+    </section>
+
+    <section class="panel" aria-labelledby="restrictions-title">
+      <h2 id="restrictions-title">2. Prohibited Uses (Anti-Piracy &amp; Software Protection)</h2>
+      <p>You may <strong>not</strong>:</p>
+      <ul>
+        <li>Copy, redistribute, re-upload, share, rent, lease, sublicense, or resell any Malmverk application, installer, package, or web bundle in whole or in part.</li>
+        <li>Decompile, reverse-engineer, extract, or repackage the application's source code, DSP engine, font compiler, or UI to build competing or derivative software.</li>
+        <li>Remove, obscure, or alter any copyright, trademark, or license notices in the software.</li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="ownership-title">
+      <h2 id="ownership-title">3. 100% Creator Ownership of Exported Output</h2>
+      <p>
+        Everything you create and export using Malmverk applications belongs <strong>100% to you</strong> for both personal and commercial projects, with <strong>zero royalties</strong> and no attribution required:
+      </p>
+      <ul>
+        <li><strong>Malmverk SFX:</strong> All exported sound effects, foley clips, jingles, voice effects, and audio packs (<code>.WAV</code>, <code>.ZIP</code>).</li>
+        <li><strong>Malmverk Sprite:</strong> All exported pixel art, sprites, animations, tilesets, and sprite sheets (<code>.PNG</code>, <code>.GIF</code>, <code>.JSON</code>, <code>.ZIP</code>).</li>
+        <li><strong>Malmverk Fonts:</strong> All exported custom fonts, logos, and bitmap font atlases (<code>.TTF</code>, <code>.OTF</code>, <code>.WOFF</code>, <code>.SVG</code>, <code>.PNG</code>, <code>.ZIP</code>).</li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="warranty-title">
+      <h2 id="warranty-title">4. Warranty Disclaimer &amp; Limitation of Liability</h2>
+      <p>
+        Malmverk software is provided "as is" without warranties of any kind, to the maximum extent permitted by applicable law. Engebretsen Digital is not liable for indirect or incidental damages, including loss of local unsaved project files. Nothing in these terms limits statutory consumer rights under Norwegian or EEA/EU law.
+      </p>
+    </section>
+
+    <section class="panel" aria-labelledby="privacy-ref-title">
+      <h2 id="privacy-ref-title">5. Privacy Policy</h2>
+      <p>
+        All Malmverk applications run 100% offline with zero data collection. Please see our <a href="./privacy.html">Official Malmverk Privacy Policy</a> for full details.
+      </p>
+    </section>
+
+    <section class="panel" aria-labelledby="law-title">
+      <h2 id="law-title">6. Governing Law &amp; Contact</h2>
+      <p>
+        These Terms of Use are governed by the laws of Norway, without limiting mandatory consumer protection laws in your country of residence.
+      </p>
+      <p><strong>Legal Entity:</strong> Engebretsen Digital (Norway)</p>
+      <p><strong>Organization Number:</strong> 937 796 684</p>
+      <p><strong>Support &amp; Legal Inquiries:</strong> <a href="mailto:malmverk.team@outlook.com">malmverk.team@outlook.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Engebretsen Digital. All rights reserved.</span>
+      <span><a href="./privacy.html">Privacy Policy</a> &middot; <a href="./index.html">Home</a></span>
+    </div>
+  </footer>
+</body>
+</html>
