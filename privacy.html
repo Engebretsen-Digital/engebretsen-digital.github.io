@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Official Privacy Policy for all Malmverk applications (Malmverk SFX, Malmverk Sprite, and Malmverk Fonts) by Engebretsen Digital.">
+  <title>Privacy Policy — Malmverk Software | Engebretsen Digital</title>
+  <style>
+    :root {
+      --bg-light: #f4f2ec;
+      --bg-dark: #111317;
+      --surface-light: #ffffff;
+      --surface-dark: #1a1e25;
+      --border-light: #d6d2c8;
+      --border-dark: #2c323d;
+      --text-light: #181a1f;
+      --text-dark: #f0eee8;
+      --muted-light: #555963;
+      --muted-dark: #a2a8b5;
+      --accent-light: #c84b18;
+      --accent-dark: #ff6b2c;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --border: var(--border-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --accent: var(--accent-light);
+
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --border: var(--border-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --accent: var(--accent-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.1rem 0;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand span { color: var(--accent); }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    main { padding: 3rem 0 4rem; }
+
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 0.5rem;
+    }
+
+    h1 {
+      font-size: clamp(1.85rem, 4.5vw, 2.6rem);
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      letter-spacing: -0.02em;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 2rem;
+    }
+
+    .panel {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin: 0 0 0.65rem;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0.5rem 0;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 0.5rem 0 0.25rem;
+      padding-left: 1.25rem;
+      color: var(--muted);
+    }
+
+    li { margin: 0.45rem 0; }
+
+    strong { color: var(--text); }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover,
+    a:focus-visible { text-decoration: underline; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    footer a { color: var(--muted); font-weight: 500; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">Engebretsen Digital <span>// Malmverk</span></a>
+      <nav aria-label="Primary">
+        <a href="./index.html">&larr; Back to Engebretsen Digital</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="eyebrow">Official Privacy Policy</p>
+    <h1>Malmverk Software Privacy Policy</h1>
+    <p class="updated">
+      Applies to <strong>Malmverk SFX</strong> (<code>com.malmverk.sfx</code>),
+      <strong>Malmverk Sprite</strong> (<code>com.malmverk.sprite</code>), and
+      <strong>Malmverk Fonts</strong> (<code>com.malmverk.fonts</code>) across iOS, iPadOS, macOS, Android, ChromeOS, Windows, and Linux.<br>
+      Last updated: December 1, 2026
+    </p>
+
+    <section class="panel" aria-labelledby="summary-title">
+      <h2 id="summary-title">1. Short Summary: 100% Offline, Zero Data Collection</h2>
+      <p>
+        Engebretsen Digital builds local-first creative software. <strong>None of the Malmverk apps collect, store, sell, share, or transmit any personal data.</strong>
+      </p>
+      <ul>
+        <li>No user accounts, sign-ins, or cloud servers.</li>
+        <li>No analytics, crash reporting SDKs, tracking pixels, or telemetry.</li>
+        <li>No advertisements or third-party ad networks.</li>
+        <li>All projects, sounds, sprites, fonts, and exports stay strictly on your own device.</li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="apps-title">
+      <h2 id="apps-title">2. Device Permissions &amp; Local Processing by App</h2>
+      <ul>
+        <li>
+          <strong>Malmverk SFX (Model MV-01 — <code>com.malmverk.sfx</code>):</strong>
+          Optional <strong>Microphone access</strong> (<code>RECORD_AUDIO</code> on Android / ChromeOS and <code>NSMicrophoneUsageDescription</code> on iPadOS / macOS) is used solely when you explicitly press the record button to capture custom foley or voice sound-effect layers. Recorded audio is processed strictly locally in your device's temporary memory, is never uploaded or sent to any server, and is discarded when you clear the layer or close the app unless you explicitly export it to your device storage.
+        </li>
+        <li>
+          <strong>Malmverk Sprite (Model MV-02 — <code>com.malmverk.sprite</code>):</strong>
+          Uses standard system file pickers and local storage only when you explicitly import reference images/sprite sheets or export your artwork (<code>.PNG</code>, <code>.GIF</code>, <code>.ZIP</code>, <code>.JSON</code>) to your device. No camera, microphone, location, or network data is collected.
+        </li>
+        <li>
+          <strong>Malmverk Fonts (Model MV-04 — <code>com.malmverk.fonts</code>):</strong>
+          Uses standard system file pickers and local storage only when you explicitly import reference images/handwriting sheets or export fonts and graphics (<code>.TTF</code>, <code>.OTF</code>, <code>.WOFF</code>, <code>.SVG</code>, <code>.PNG</code>, <code>.ZIP</code>) to your device. No personal data is collected or transmitted.
+        </li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="storage-title">
+      <h2 id="storage-title">3. Local Autosave &amp; User Files</h2>
+      <p>
+        Malmverk apps may save your active studio preferences and work-in-progress projects locally on your device (using local browser/app storage) so you do not lose your work between sessions. You can clear this local data at any time from your operating system's app settings or by uninstalling the app.
+      </p>
+    </section>
+
+    <section class="panel" aria-labelledby="children-title">
+      <h2 id="children-title">4. Children's Privacy</h2>
+      <p>
+        Because Malmverk SFX, Malmverk Sprite, and Malmverk Fonts operate completely offline and collect zero personal information from any user of any age, no personal data from children under 13 (or the applicable age of digital consent in your jurisdiction) is ever collected, stored, or shared.
+      </p>
+    </section>
+
+    <section class="panel" aria-labelledby="stores-title">
+      <h2 id="stores-title">5. Third-Party Storefronts</h2>
+      <p>
+        Purchases, billing, and app distribution are handled directly by the storefront you choose (Apple App Store, Google Play Store, or itch.io) under their respective privacy policies. Engebretsen Digital does not receive your payment card details or personal contact information from store purchases.
+      </p>
+    </section>
+
+    <section class="panel" aria-labelledby="contact-title">
+      <h2 id="contact-title">6. Contact &amp; Developer Information</h2>
+      <p><strong>Developer / Legal Entity:</strong> Engebretsen Digital (Norway)</p>
+      <p><strong>Organization Number:</strong> 937 796 684</p>
+      <p><strong>Support &amp; Privacy Inquiries:</strong> <a href="mailto:malmverk.team@outlook.com">malmverk.team@outlook.com</a></p>
+      <p><strong>Website:</strong> <a href="https://engebretsen-digital.github.io">https://engebretsen-digital.github.io</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Engebretsen Digital. All rights reserved.</span>
+      <a href="./index.html">Engebretsen Digital Home</a>
+    </div>
+  </footer>
+</body>
+</html>
