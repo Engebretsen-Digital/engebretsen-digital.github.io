@@ -170,8 +170,8 @@ a:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
-  padding: 0.36rem 0.72rem;
-  border-radius: 7px;
+  padding: 0.28rem 0.75rem 0.28rem 0.34rem;
+  border-radius: 8px;
   border: 1px solid var(--border-strong);
   background: var(--surface-2);
   color: var(--text);
@@ -188,12 +188,11 @@ a:focus-visible {
   border-color: var(--accent);
 }
 
-.brand-led {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 8px color-mix(in srgb, var(--accent) 65%, transparent);
+.brand-logo {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  display: block;
   flex-shrink: 0;
 }
 
